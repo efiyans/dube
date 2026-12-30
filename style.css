@@ -16,3 +16,7 @@ li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding
 li button{width:auto;margin:0;padding:4px 10px;background:#667}
 .owes{color:#a12d2f;font-weight:700}.paid{color:#1d6b45;font-weight:700}
 #msg{color:#a12d2f}
+select{width:100%;font:inherit;padding:12px;border-radius:6px}
+#stats,li span:first-child{white-space:pre-line}
+li span:first-child{flex:1}
+.voided{text-decoration:line-through;opacity:.5}

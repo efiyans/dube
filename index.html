@@ -25,6 +25,7 @@
 
 <section id="home" hidden>
   <div class="total">ጠቅላላ ዱቤ (Total owed)<strong id="total"></strong></div>
+  <p id="stats"></p>
   <input id="search" type="search" placeholder="ደንበኛ ፈልግ (Search)">
   <ul id="customers"></ul>
   <form id="addCustomer">
@@ -37,10 +38,21 @@
 <section id="detail" hidden>
   <button id="back">ተመለስ (Back)</button>
   <h2 id="who"></h2>
+  <details><summary>ደንበኛ አስተካክል (Edit customer)</summary>
+  <form id="editCustomer">
+    <input id="editName" required>
+    <input id="editPhone" type="tel" required>
+    <button>አስቀምጥ (Save)</button>
+    <button type="button" id="archive"></button>
+  </form></details>
   <div class="total">ቀሪ (Balance)<strong id="balance"></strong></div>
   <form id="addEntry">
     <input id="note" placeholder="ዕቃ (Items)">
     <input id="amount" type="number" inputmode="decimal" min="0.01" step="0.01" placeholder="ብር (Amount)" required>
+    <select id="method" aria-label="Payment method">
+      <option value="cash">ጥሬ ገንዘብ (Cash)</option><option value="telebirr">ቴሌብር (Telebirr)</option>
+      <option value="bank">ባንክ (Bank transfer)</option><option value="other">ሌላ (Other)</option>
+    </select>
     <button value="credit" class="credit">ዱቤ (Credit)</button>
     <button value="payment" class="payment">ክፍያ (Payment)</button>
   </form>
