@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173f5f">
+<title>ዱቤ መዝገብ</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>ዱቤ መዝገብ</h1><button id="logout" hidden>ውጣ (Sign out)</button></header>
+<main>
+<p id="msg" role="alert"></p>
+
+<form id="login" hidden>
+  <input id="email" type="email" placeholder="ኢሜይል (Email)" required>
+  <input id="password" type="password" placeholder="የይለፍ ቃል (Password)" minlength="6" required>
+  <button>ግባ (Sign in)</button>
+  <button type="button" id="signup">አዲስ መለያ (Create account)</button>
+  <button type="button" id="reset">የይለፍ ቃል ረሳሁ (Forgot password)</button>
+</form>
+
+<section id="home" hidden>
+  <div class="total">ጠቅላላ ዱቤ (Total owed)<strong id="total"></strong></div>
+  <input id="search" type="search" placeholder="ደንበኛ ፈልግ (Search)">
+  <ul id="customers"></ul>
+  <form id="addCustomer">
+    <input id="name" placeholder="ስም (Name)" required>
+    <input id="phone" type="tel" placeholder="ስልክ (Phone) 09..." required>
+    <button>ደንበኛ ጨምር (Add customer)</button>
+  </form>
+</section>
+
+<section id="detail" hidden>
+  <button id="back">ተመለስ (Back)</button>
+  <h2 id="who"></h2>
+  <div class="total">ቀሪ (Balance)<strong id="balance"></strong></div>
+  <form id="addEntry">
+    <input id="note" placeholder="ዕቃ (Items)">
+    <input id="amount" type="number" inputmode="decimal" min="0.01" step="0.01" placeholder="ብር (Amount)" required>
+    <button value="credit" class="credit">ዱቤ (Credit)</button>
+    <button value="payment" class="payment">ክፍያ (Payment)</button>
+  </form>
+  <a id="sms" class="button">በSMS አስታውስ (Send reminder)</a>
+  <ul id="entries"></ul>
+</section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
